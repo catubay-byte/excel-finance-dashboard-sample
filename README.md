@@ -1,6 +1,6 @@
 FinSight 360: Interactive Excel Finance Dashboard (Sample Data)
 
-An Excel finance project covering ledger checks, financial statements, budget variance, opex review and cash forecasting. All company names and figures are fictitious.
+An Excel finance project covering ledger checks, financial statements, budget variance, opex review and cash forecasting.
 
 Objective:
 Show how raw ledger data can be turned into checked, readable management reporting in one workbook, without macros.
@@ -53,4 +53,4 @@ Limitations:
 • Some viewers, including phone apps, may not show slicers.
 
 Disclosure:
-This project was built with the help of Claude (Anthropic) using Python (openpyxl), with formulas checked in LibreOffice. All data is fictitious and for demonstration only.
+This project was built with the help of Claude (Anthropic) using Python (openpyxl), with formulas checked in LibreOffice. All company names and figures came from Claude recommended public dataset and for demonstration only.
